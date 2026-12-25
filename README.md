@@ -3,7 +3,7 @@
 Prototype van een mobiele webapp waarmee inspecteurs hun inspecties bekijken en afronden.
 Gemaakt met Angular, Ionic en NgRx SignalStore.
 
-**Online demo:** VUL-HIER-UW-NETLIFY-LINK-IN
+**Online demo:** https://app.netlify.com/projects/real-estate-care-jke6/overview?modal=go-live&from_hud=private&hud_action=make_public
 
 Log in met gebruikersnaam `alex` en wachtwoord `demo1234`. Daarna verschijnt de code voor stap 2 op het scherm.
 
@@ -17,7 +17,7 @@ npm run api
 Open een tweede terminal:
 
 ```bash
-npm start
+npm start of ionic serve
 ```
 
 De app staat op <http://localhost:4200>.
@@ -63,7 +63,7 @@ In stap 3 is de lijst met uitgevoerde inspecties van het dashboard naar een eige
 
 - Alle schermen behalve het inlogscherm zijn afgeschermd met een route guard.
 - Angular escapet de getoonde gegevens. Dat helpt tegen XSS.
-- De API accepteert alleen verzoeken van de adressen van de app (CORS).
+- De lokale API gebruikt CORS. Daardoor mogen in de browser alleen de adressen van de app de antwoorden lezen. CORS is geen toegangscontrole, buiten de browser om is de API voor iedereen op te vragen.
 
 Het inloggen is alleen een simulatie en **niet veilig**. Het wachtwoord staat in de code, de loginstatus staat
 in local storage en de API controleert niet wie er is ingelogd. De online demo gebruikt wel HTTPS. In een echte app controleert de server de gebruiker.
