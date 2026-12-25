@@ -3,7 +3,11 @@
 Prototype van een mobiele webapp waarmee inspecteurs hun inspecties bekijken en afronden.
 Gemaakt met Angular, Ionic en NgRx SignalStore.
 
-## Starten
+**Online demo:** VUL-HIER-UW-NETLIFY-LINK-IN
+
+Log in met gebruikersnaam `alex` en wachtwoord `demo1234`. Daarna verschijnt de code voor stap 2 op het scherm.
+
+## Lokaal starten
 
 ```bash
 npm install
@@ -16,8 +20,7 @@ Open een tweede terminal:
 npm start
 ```
 
-De app staat op <http://localhost:4200>. Log in met gebruikersnaam `alex` en wachtwoord `demo1234`.
-Daarna verschijnt de code voor stap 2 op het scherm.
+De app staat op <http://localhost:4200>.
 
 ## Onderdelen
 
@@ -39,11 +42,18 @@ code vraagt dan de klassieke NgRx Store en aansluit op de signals van Angular.
 Eigen componenten zijn `DashboardCard`, `InspectionList`, `InspectionDetail` en `TabBar`. De overige
 onderdelen, zoals kaarten, knoppen en invoervelden, komen uit Ionic.
 
+## Hosting
+
+De app draait op Netlify. Bij elke push naar GitHub bouwt Netlify een nieuwe versie met de instellingen uit
+`netlify.toml`. De Express-server draait alleen lokaal. Online leveren twee Netlify Functions
+(`netlify/functions`) dezelfde gegevens uit `api/db.json`.
+
 ## Proces
 
 1. Dashboard met vier kaarten in de huisstijl.
 2. Datamodel, JSON-bestand, web API en de lijst met uitgevoerde inspecties.
 3. Routing, inlogscherm, state management en de overige schermen.
+4. Online zetten via Netlify.
 
 In stap 3 is de lijst met uitgevoerde inspecties van het dashboard naar een eigen scherm verplaatst.
 
@@ -56,7 +66,7 @@ In stap 3 is de lijst met uitgevoerde inspecties van het dashboard naar een eige
 - De API accepteert alleen verzoeken van de adressen van de app (CORS).
 
 Het inloggen is alleen een simulatie en **niet veilig**. Het wachtwoord staat in de code, de loginstatus staat
-in local storage en de API controleert niet wie er is ingelogd. In een echte app doet de server dit, via HTTPS.
+in local storage en de API controleert niet wie er is ingelogd. De online demo gebruikt wel HTTPS. In een echte app controleert de server de gebruiker.
 
 ### Usability (10 heuristieken van Jakob Nielsen)
 

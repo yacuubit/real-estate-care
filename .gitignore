@@ -20,6 +20,9 @@ log.txt
 # Ionic
 /.ionic
 /www
+
+# Netlify
+/.netlify
 /platforms
 /plugins
 

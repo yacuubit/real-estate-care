@@ -1,0 +1,22 @@
+[build]
+  command = "npm run build"
+  publish = "www"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# De web API: /api/inspections en /api/documents
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Alle andere adressen horen bij de Angular-router
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
