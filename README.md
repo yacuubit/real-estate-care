@@ -64,7 +64,7 @@ Bronnen: [Angular](https://angular.dev/overview), [React](https://react.dev/lear
   (WebNative), Angular Language Service en ESLint.
 - **Node.js en npm** om pakketten te installeren en scripts uit `package.json` uit te voeren.
 - **Angular CLI** voor de ontwikkelserver (`npm start`), de build (`npm run build`) en tests (`npm test`).
-- **Git en GitHub** voor versiebeheer en **Netlify** voor de hosting.
+- **GitHub** voor versiebeheer en **Netlify** voor de hosting.
 
 Dit project gebruikt geen Webpack. De Angular CLI bouwt hier met **esbuild** en gebruikt **Vite** voor de
 ontwikkelserver. Die doen hetzelfde soort werk: TypeScript en Sass omzetten en de code bundelen.
