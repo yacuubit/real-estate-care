@@ -2,17 +2,17 @@
   <h2 id="inspection-heading">Uitgevoerde inspecties</h2>
   <p class="subtitle">Nieuwste inspectie bovenaan</p>
 
-  @if (loading()) {
+  @if (store.loading()) {
     <div class="loading-state" role="status">
-      
+      <ion-spinner aria-hidden="true"></ion-spinner>
       <span>Inspecties laden…</span>
     </div>
-  } @else if (errorMessage()) {
-    <p role="alert">{{ errorMessage() }}</p>
-    Opnieuw proberen
+  } @else if (store.errorMessage()) {
+    <p role="alert">{{ store.errorMessage() }}</p>
+    <ion-button (click)="store.load()">Opnieuw proberen</ion-button>
   } @else {
     
-      @for (inspection of inspections(); track inspection.id) {
+      @for (inspection of store.completed(); track inspection.id) {
         <ion-item>
             <button
             type="button"

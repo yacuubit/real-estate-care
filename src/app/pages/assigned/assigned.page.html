@@ -1,0 +1,34 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Real Estate Care</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="page">
+    <h1>Toegewezen rapportages</h1>
+    <p><a routerLink="/uitgevoerd">Naar uitgevoerde rapportages</a></p>
+
+    @if (store.loading()) {
+      <p role="status">Inspecties laden…</p>
+    } @else if (store.errorMessage()) {
+      <p class="error" role="alert">{{ store.errorMessage() }}</p>
+      <ion-button (click)="store.load()">Opnieuw proberen</ion-button>
+    } @else {
+      @for (inspection of store.assigned(); track inspection.id) {
+        <ion-card>
+          <ion-card-content>
+            <h2>{{ inspection.property.address }}, {{ inspection.property.city }}</h2>
+            <p>Gepland: {{ inspection.inspectionDate | date:'dd-MM-yyyy HH:mm':'UTC' }} UTC</p>
+            <p>Inspecteur: {{ inspection.inspector.firstName }} {{ inspection.inspector.lastName }}</p>
+            <ion-button (click)="complete(inspection)">Markeer als uitgevoerd</ion-button>
+          </ion-card-content>
+        </ion-card>
+      } @empty {
+        <p>Er zijn geen openstaande inspecties.</p>
+      }
+    }
+  </div>
+</ion-content>
+
+<app-tab-bar activeTab="toegewezen"></app-tab-bar>

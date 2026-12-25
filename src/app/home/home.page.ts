@@ -1,18 +1,13 @@
-import { InspectionListComponent } from '../components/inspection-list/inspection-list.component';
-
-import { Component, inject } from '@angular/core';
+import { Component, OnInit, inject } from '@angular/core';
+import { Router } from '@angular/router';
 import {
-  AlertController,
   IonBadge,
   IonCol,
   IonContent,
   IonGrid,
   IonHeader,
   IonIcon,
-  IonLabel,
   IonRow,
-  IonTabBar,
-  IonTabButton,
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
@@ -28,6 +23,8 @@ import {
 } from 'ionicons/icons';
 
 import { DashboardCardComponent } from '../components/dashboard-card/dashboard-card.component';
+import { TabBarComponent } from '../components/tab-bar/tab-bar.component';
+import { InspectionStore } from '../stores/inspection.store';
 
 @Component({
   selector: 'app-home',
@@ -41,17 +38,15 @@ import { DashboardCardComponent } from '../components/dashboard-card/dashboard-c
     IonGrid,
     IonHeader,
     IonIcon,
-    IonLabel,
     IonRow,
-    IonTabBar,
-    IonTabButton,
     IonToolbar,
     DashboardCardComponent,
-    InspectionListComponent,
+    TabBarComponent,
   ],
 })
-export class HomePage {
-  private readonly alertController = inject(AlertController);
+export class HomePage implements OnInit {
+  private readonly router = inject(Router);
+  readonly store = inject(InspectionStore);
 
   constructor() {
     addIcons({
@@ -66,13 +61,11 @@ export class HomePage {
     });
   }
 
-  async openFeature(title: string) {
-    const alert = await this.alertController.create({
-      header: title,
-      message: 'Deze functie wordt in een volgende stap uitgewerkt.',
-      buttons: ['Sluiten'],
-    });
+  ngOnInit(): void {
+    this.store.load();
+  }
 
-    await alert.present();
+  openPage(url: string): void {
+    this.router.navigateByUrl(url);
   }
 }

@@ -69,6 +69,16 @@
         "modifications": [{ "existingSituationUrl": null, "location": "Badkamer", "performedBy": "contractor", "description": "Extra lichtpunt aangebracht.", "requiredAction": "adjustAndInspect", "remarks": "Afwerking en keuring nodig." }],
         "photos": []
       }
-    }
+    },
+    {"id": "inspectionF", "inspectionDate": "2027-01-11T08:30:00Z", "status": "assigned", "property": {"id": "propertyF", "address": "Testkade 14", "city": "Amsterdam", "tenantId": "tenantF"}, "inspector": {"id": "inspectorA", "firstName": "Alex", "lastName": "Jansen", "email": "alex@example.com"}, "findings": {"damage": [], "maintenance": [], "installations": [], "modifications": [], "photos": []}},
+    {"id": "inspectionG", "inspectionDate": "2027-01-12T12:00:00Z", "status": "assigned", "property": {"id": "propertyG", "address": "Demolaan 31", "city": "Haarlem", "tenantId": "tenantG"}, "inspector": {"id": "inspectorA", "firstName": "Alex", "lastName": "Jansen", "email": "alex@example.com"}, "findings": {"damage": [], "maintenance": [], "installations": [], "modifications": [], "photos": []}},
+    {"id": "inspectionH", "inspectionDate": "2027-01-14T09:15:00Z", "status": "assigned", "property": {"id": "propertyH", "address": "Voorbeeldhof 7", "city": "Almere", "tenantId": "tenantH"}, "inspector": {"id": "inspectorA", "firstName": "Alex", "lastName": "Jansen", "email": "alex@example.com"}, "findings": {"damage": [], "maintenance": [], "installations": [], "modifications": [], "photos": []}}
+  ],
+  "documents": [
+    {"id": "normblad-conditiemeting", "title": "Normblad conditiemeting", "category": "Normblad", "description": "Uitleg over conditiescores van 1 (uitstekend) tot 6 (zeer slecht) voor gebouwdelen.", "url": "assets/docs/normblad-conditiemeting.pdf"},
+    {"id": "normblad-schadeclassificatie", "title": "Normblad schadeclassificatie", "category": "Normblad", "description": "Wanneer kiest u slijtage, geweld, calamiteit of een andere schadesoort?", "url": "assets/docs/normblad-schadeclassificatie.pdf"},
+    {"id": "testprocedure-verwarming", "title": "Testprocedure verwarming", "category": "Testprocedure", "description": "Stappenplan voor de controle van cv-ketel, radiatoren en thermostaat.", "url": "assets/docs/testprocedure-verwarming.pdf"},
+    {"id": "testprocedure-luchtverversing", "title": "Testprocedure luchtverversing", "category": "Testprocedure", "description": "Stappenplan voor de controle van ventilatie en afzuiging.", "url": "assets/docs/testprocedure-luchtverversing.pdf"},
+    {"id": "testprocedure-elektra", "title": "Testprocedure elektra", "category": "Testprocedure", "description": "Visuele controle van meterkast, groepen en aardlekschakelaar.", "url": "assets/docs/testprocedure-elektra.pdf"}
   ]
 }

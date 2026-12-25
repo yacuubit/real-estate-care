@@ -1,0 +1,21 @@
+<ion-tab-bar [selectedTab]="activeTab" (ionTabButtonClick)="openTab($event)">
+  <ion-tab-button tab="home">
+    <ion-icon name="home-outline" aria-hidden="true"></ion-icon>
+    <ion-label>Dashboard</ion-label>
+  </ion-tab-button>
+
+  <ion-tab-button tab="toegewezen">
+    <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+    <ion-label>Rapportages</ion-label>
+  </ion-tab-button>
+
+  <ion-tab-button tab="kennisbank">
+    <ion-icon name="book-outline" aria-hidden="true"></ion-icon>
+    <ion-label>Kennisbank</ion-label>
+  </ion-tab-button>
+
+  <ion-tab-button tab="instellingen">
+    <ion-icon name="settings-outline" aria-hidden="true"></ion-icon>
+    <ion-label>Instellingen</ion-label>
+  </ion-tab-button>
+</ion-tab-bar>

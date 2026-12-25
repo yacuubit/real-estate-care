@@ -21,6 +21,16 @@ app.get('/api/inspections', async (_request, response) => {
   }
 });
 
+app.get('/api/documents', async (_request, response) => {
+  try {
+    const database = JSON.parse(await readFile(databaseUrl, 'utf8'));
+    response.json(database.documents);
+  } catch (error) {
+    console.error('Could not load documents:', error);
+    response.status(500).json({ message: 'Could not load documents.' });
+  }
+});
+
 app.listen(port, '127.0.0.1', () => {
   console.log(`Inspection API: http://localhost:${port}/api/inspections`);
 });

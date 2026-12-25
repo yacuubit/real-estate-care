@@ -1,0 +1,34 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Real Estate Care</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="page">
+    <h1>Kennisbank</h1>
+
+    @if (store.loading()) {
+      <p role="status">Documenten laden…</p>
+    } @else if (store.errorMessage()) {
+      <p class="error" role="alert">{{ store.errorMessage() }}</p>
+      <ion-button (click)="store.load()">Opnieuw proberen</ion-button>
+    } @else {
+      @for (document of store.documents(); track document.id) {
+        <ion-card>
+          <ion-card-content>
+            <h2>{{ document.title }}</h2>
+            <p>{{ document.category }}: {{ document.description }}</p>
+            <a [href]="document.url" target="_blank" rel="noopener">
+              {{ document.title }} openen (pdf, nieuw tabblad)
+            </a>
+          </ion-card-content>
+        </ion-card>
+      } @empty {
+        <p>Er zijn geen documenten.</p>
+      }
+    }
+  </div>
+</ion-content>
+
+<app-tab-bar activeTab="kennisbank"></app-tab-bar>

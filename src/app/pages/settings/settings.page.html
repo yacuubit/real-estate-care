@@ -1,0 +1,41 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Real Estate Care</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="page">
+    <h1>Instellingen</h1>
+
+    <form [formGroup]="form" (ngSubmit)="save()">
+      <ion-input
+        label="Naam"
+        labelPlacement="stacked"
+        fill="outline"
+        formControlName="name"
+        autocomplete="name"
+      ></ion-input>
+      <ion-input
+        label="E-mailadres"
+        labelPlacement="stacked"
+        fill="outline"
+        type="email"
+        formControlName="email"
+        autocomplete="email"
+      ></ion-input>
+      <ion-toggle formControlName="notifications">Meldingen</ion-toggle>
+      <ion-toggle formControlName="sounds">Geluiden</ion-toggle>
+
+      @if (message()) {
+        <p [class.error]="form.invalid" role="status">{{ message() }}</p>
+      }
+
+      <ion-button type="submit" expand="block">Opslaan</ion-button>
+    </form>
+
+    <ion-button expand="block" fill="outline" (click)="logout()">Uitloggen</ion-button>
+  </div>
+</ion-content>
+
+<app-tab-bar activeTab="instellingen"></app-tab-bar>

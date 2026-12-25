@@ -1,0 +1,45 @@
+<ion-content>
+  <div class="page">
+    <img src="assets/logo2black.svg" alt="Real Estate Care" class="logo" />
+    <h1>Inloggen</h1>
+
+    @if (errorMessage()) {
+      <p class="error" role="alert">{{ errorMessage() }}</p>
+    }
+
+    @if (!auth.code()) {
+      <form [formGroup]="loginForm" (ngSubmit)="login()">
+        <ion-input
+          label="Gebruikersnaam"
+          labelPlacement="stacked"
+          fill="outline"
+          formControlName="username"
+          autocomplete="username"
+        ></ion-input>
+        <ion-input
+          label="Wachtwoord"
+          labelPlacement="stacked"
+          fill="outline"
+          type="password"
+          formControlName="password"
+          autocomplete="current-password"
+        ></ion-input>
+        <ion-button type="submit" expand="block">Volgende</ion-button>
+      </form>
+      <p>Demo: gebruikersnaam <strong>alex</strong>, wachtwoord <strong>demo1234</strong></p>
+    } @else {
+      <p role="status">Simulatie van uw telefoon: uw code is <strong>{{ auth.code() }}</strong></p>
+      <form [formGroup]="codeForm" (ngSubmit)="verifyCode()">
+        <ion-input
+          label="Code van 6 cijfers"
+          labelPlacement="stacked"
+          fill="outline"
+          inputmode="numeric"
+          formControlName="code"
+          autocomplete="one-time-code"
+        ></ion-input>
+        <ion-button type="submit" expand="block">Inloggen</ion-button>
+      </form>
+    }
+  </div>
+</ion-content>

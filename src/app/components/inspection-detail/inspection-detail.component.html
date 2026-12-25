@@ -71,7 +71,7 @@
         <p><strong>Referentie:</strong> {{ photo.id }}</p>
         <p><strong>Onderdeel:</strong> {{ label(photo.section) }}, bevinding {{ photo.itemIndex + 1 }}</p>
         <p>{{ photo.description }}</p>
-        <img loading="lazy">
+        <img [src]="photo.url" [alt]="photo.description" loading="lazy">
       </div>
     } @empty {
       <p>Geen foto's toegevoegd.</p>
