@@ -169,7 +169,7 @@ CORS is geen toegangscontrole: buiten de browser om is de API voor iedereen op t
 | 1.1.1 Niet-tekstuele content | A | Het logo heeft een alternatieve tekst. De bel heeft een tekst met het aantal inspecties. Andere pictogrammen zijn verborgen voor schermlezers. |
 | 1.3.1 Info en relaties | A | Koppen en gekoppelde labels bij invoervelden. |
 | 1.4.1 Gebruik van kleur | A | Een fout heeft naast kleur altijd tekst. |
-| 2.1.1 Toetsenbord | A | Knoppen, links en Ionic-componenten. **Nog zelf te testen.** |
+| 2.1.1 Toetsenbord | A | Knoppen, links en Ionic-componenten. Alle functies werken met alleen het toetsenbord. Getest op 25 december 2026. |
 | 2.4.2 Paginatitel | A | Elk scherm heeft een eigen titel. |
 | 3.1.1 Taal van de pagina | A | De pagina staat op Nederlands. |
 | 3.3.1 Foutidentificatie | A | De foutmelding staat bij het veld. |
@@ -178,15 +178,16 @@ CORS is geen toegangscontrole: buiten de browser om is de API voor iedereen op t
 | 1.4.3 Contrast | AA | Knoppen en tekstaccenten gebruiken een donkerder turquoise met een contrast van 5,7:1. De merkkleur haalde 2,9:1. |
 | 1.4.4 Tekst vergroten | AA | Inzoomen is mogelijk. |
 
-**Lighthouse:** alle schermen zijn op 25 december 2026 getest in Chrome. Elk scherm scoorde 100 voor
+**Lighthouse:** Alle schermen zijn op 25 december 2026 getest in Chrome. Elk scherm scoorde 100 voor
 Accessibility.
 
-**Voldoet de app aan niveau A?** De automatische controle vond geen problemen. Lighthouse controleert alleen
-niet alle richtlijnen, dus volledige conformiteit is hiermee niet aangetoond. Een test met alleen het
-toetsenbord en een test met een schermlezer moeten nog gebeuren.
+**Toetsenbord:** Ik heb de app bediend met alleen Tab, Shift+Tab, Enter en spatie. Inloggen, navigeren, een
+inspectie afronden of annuleren, details openen en instellingen opslaan werkten allemaal. Steeds was
+zichtbaar welk onderdeel actief was.
 
-**Voldoet de app aan niveau A?** De app is ontworpen op niveau A, maar dat is nog niet aangetoond. Een controle
-met Lighthouse, een test met alleen het toetsenbord en een test met een schermlezer moeten nog gebeuren.
+**Voldoet de app aan niveau A?** In beide tests zijn geen problemen gevonden. De app is ontworpen op niveau A
+en voldoet op de geteste punten. Volledige conformiteit is niet aangetoond, omdat een test met een
+schermlezer nog ontbreekt.
 
 ### Style guides en best practices
 
