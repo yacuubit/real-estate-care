@@ -178,6 +178,13 @@ CORS is geen toegangscontrole: buiten de browser om is de API voor iedereen op t
 | 1.4.3 Contrast | AA | Knoppen en tekstaccenten gebruiken een donkerder turquoise met een contrast van 5,7:1. De merkkleur haalde 2,9:1. |
 | 1.4.4 Tekst vergroten | AA | Inzoomen is mogelijk. |
 
+**Lighthouse:** alle schermen zijn op 25 december 2026 getest in Chrome. Elk scherm scoorde 100 voor
+Accessibility.
+
+**Voldoet de app aan niveau A?** De automatische controle vond geen problemen. Lighthouse controleert alleen
+niet alle richtlijnen, dus volledige conformiteit is hiermee niet aangetoond. Een test met alleen het
+toetsenbord en een test met een schermlezer moeten nog gebeuren.
+
 **Voldoet de app aan niveau A?** De app is ontworpen op niveau A, maar dat is nog niet aangetoond. Een controle
 met Lighthouse, een test met alleen het toetsenbord en een test met een schermlezer moeten nog gebeuren.
 
