@@ -50,8 +50,9 @@ export class SettingsPage {
   });
 
   save(): void {
+    this.form.markAllAsTouched();
     if (this.form.invalid) {
-      this.message.set('Vul een naam en een geldig e-mailadres in.');
+      this.message.set('Niet opgeslagen. Controleer de gemarkeerde velden.');
       return;
     }
 

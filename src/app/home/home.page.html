@@ -7,9 +7,16 @@
       class="header-logo"
     />
 
-    <div slot="end" class="notification-button">
+    <div
+      slot="end"
+      class="notification-button"
+      role="img"
+      [attr.aria-label]="'Openstaande inspecties: ' + store.assigned().length"
+    >
       <ion-icon name="notifications-outline" aria-hidden="true"></ion-icon>
-      <ion-badge color="danger">{{ store.assigned().length }}</ion-badge>
+      @if (settings.notifications()) {
+        <ion-badge color="danger">{{ store.assigned().length }}</ion-badge>
+      }
     </div>
   </ion-toolbar>
 </ion-header>

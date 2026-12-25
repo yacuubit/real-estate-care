@@ -25,6 +25,7 @@ import {
 import { DashboardCardComponent } from '../components/dashboard-card/dashboard-card.component';
 import { TabBarComponent } from '../components/tab-bar/tab-bar.component';
 import { InspectionStore } from '../stores/inspection.store';
+import { SettingsStore } from '../stores/settings.store';
 
 @Component({
   selector: 'app-home',
@@ -47,6 +48,7 @@ import { InspectionStore } from '../stores/inspection.store';
 export class HomePage implements OnInit {
   private readonly router = inject(Router);
   readonly store = inject(InspectionStore);
+  readonly settings = inject(SettingsStore);
 
   constructor() {
     addIcons({

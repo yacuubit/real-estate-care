@@ -1,5 +1,7 @@
 {
   "recommendations": [
-    "Webnative.webnative"
+    "Webnative.webnative",
+    "Angular.ng-template",
+    "dbaeumer.vscode-eslint"
   ]
 }

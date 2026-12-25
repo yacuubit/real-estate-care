@@ -1,10 +1,11 @@
 :root {
-  --ion-color-primary: #00aaa2;
-  --ion-color-primary-rgb: 0, 170, 162;
+  /* Donkerder dan de merkkleur, zodat witte tekst genoeg contrast heeft (5,7:1) */
+  --ion-color-primary: #00736d;
+  --ion-color-primary-rgb: 0, 115, 109;
   --ion-color-primary-contrast: #ffffff;
   --ion-color-primary-contrast-rgb: 255, 255, 255;
-  --ion-color-primary-shade: #009990;
-  --ion-color-primary-tint: #1ab3ab;
+  --ion-color-primary-shade: #006560;
+  --ion-color-primary-tint: #1a817c;
 
   --rec-teal: #00aaa2;
   --rec-slate: #475e6c;

@@ -14,6 +14,7 @@
           labelPlacement="stacked"
           fill="outline"
           formControlName="username"
+          errorText="Vul uw gebruikersnaam in."
           autocomplete="username"
         ></ion-input>
         <ion-input
@@ -22,6 +23,7 @@
           fill="outline"
           type="password"
           formControlName="password"
+          errorText="Vul uw wachtwoord in."
           autocomplete="current-password"
         ></ion-input>
         <ion-button type="submit" expand="block">Volgende</ion-button>
@@ -36,6 +38,7 @@
           fill="outline"
           inputmode="numeric"
           formControlName="code"
+          errorText="Vul de code van 6 cijfers in."
           autocomplete="one-time-code"
         ></ion-input>
         <ion-button type="submit" expand="block">Inloggen</ion-button>
